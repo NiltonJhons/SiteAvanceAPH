@@ -177,6 +177,11 @@ h2{font-size:1.8rem}
 .chk{display:flex;align-items:center;gap:.6rem;align-self:end;padding-bottom:.8rem}
 .btn.o2{background:none;color:var(--tx);border-color:var(--ln)}
 [data-theme=dark] input{color-scheme:dark}
+#ad{max-height:90vh;overflow-y:auto}
+#ad label,#ad .r2>*{min-width:0}
+#ad input:not([type=checkbox]),#ad select{width:100%;min-width:0}
+.r2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:480px){.r2{grid-template-columns:1fr}#ad{padding:1.4rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.ecg path{stroke-dashoffset:0}.rv,.rv.l,.rv.r,.rv.z{opacity:1;transform:none}#pg{display:none}}
 </style>
 </head>
