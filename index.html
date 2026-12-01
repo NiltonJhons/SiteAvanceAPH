@@ -150,6 +150,33 @@ h2{font-size:1.8rem}
 .pn h3{font-size:1.3rem}.pn h3 i{width:40px;height:40px}
 .fl{right:12px;bottom:12px}.fl a,.fl button{width:46px;height:46px}.fl svg{width:25px}
 }
+.nx-sec{background:radial-gradient(circle at 15% 20%,#27409f 0,var(--hero) 65%);color:#fff}
+.nx-sec h2{color:#fff}.nx-sec .sub{color:#ffffffcc}
+.nc{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;background:#ffffff14;border:1px solid #ffffff30;border-radius:28px;padding:2rem;backdrop-filter:blur(6px);box-shadow:0 30px 60px #0005}
+.nc h3{color:#fff;font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:1.2rem}
+.ng{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ng>div{display:flex;gap:.8rem;align-items:center}
+.ng i{font-style:normal;font-size:1.4rem;width:46px;height:46px;border-radius:14px;background:#ffffff1f;display:grid;place-items:center;flex:none}
+.ng small{display:block;opacity:.7;font-size:.82rem}.ng b{font-weight:600}
+.nr{text-align:center;display:grid;gap:1rem;justify-items:center}
+.vg{display:inline-flex;align-items:center;gap:.6rem;padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:1.05rem;color:#fff}
+.vg.on{background:#16a34a;animation:pl 2s infinite}
+.vg.on::before{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.vg.off{background:#6b7280}
+@keyframes pl{0%{box-shadow:0 0 0 0 #16a34aaa}70%,100%{box-shadow:0 0 0 16px #16a34a00}}
+.nv{font:700 3rem/1 "Playfair Display",serif}.nv small{display:block;font:400 .95rem "Source Sans 3",sans-serif;opacity:.8}
+.ne{text-align:center;border:2px dashed #ffffff55;border-radius:28px;padding:2.5rem 1.5rem;display:grid;gap:1rem;justify-items:center}
+.ne i{font-style:normal;font-size:2.6rem}.ne h3{color:#fff;font-size:1.8rem}.ne p{max-width:46ch;opacity:.85}
+@media(max-width:860px){.nc{grid-template-columns:1fr;padding:1.4rem}.ng{grid-template-columns:1fr}}
+#ad{border:0;border-radius:24px;padding:1.8rem;width:min(440px,92vw);background:var(--sf);color:var(--tx);box-shadow:0 30px 80px #000a;margin:auto}
+#ad::backdrop{background:#000a}
+#ad form{border:0;padding:0;background:none}#ad h3{margin-bottom:1rem}
+.x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--mu)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.er{color:var(--ac);font-weight:600;min-height:1.2em}
+.chk{display:flex;align-items:center;gap:.6rem;align-self:end;padding-bottom:.8rem}
+.btn.o2{background:none;color:var(--tx);border-color:var(--ln)}
+[data-theme=dark] input{color-scheme:dark}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.ecg path{stroke-dashoffset:0}.rv,.rv.l,.rv.r,.rv.z{opacity:1;transform:none}#pg{display:none}}
 </style>
 </head>
@@ -157,7 +184,7 @@ h2{font-size:1.8rem}
 <div id="pg"></div>
 <header><div class="w">
 <a class="brand" href="#inicio"><img src="img/logo.jpg" alt="Logo Avance APH e Treinamentos"><span>Moniza Cavalcante</span></a>
-<nav id="nav"><a href="#sobre" data-t="n1"></a><a href="#cursos" data-t="n2"></a><a href="#formacao" data-t="n3"></a><a href="#habilidades" data-t="n4"></a><a href="#depoimentos" data-t="n5"></a><a href="#contato" data-t="n6"></a></nav>
+<nav id="nav"><a href="#sobre" data-t="n1"></a><a href="#cursos" data-t="n2"></a><a href="#proximo" id="n7"></a><a href="#formacao" data-t="n3"></a><a href="#habilidades" data-t="n4"></a><a href="#depoimentos" data-t="n5"></a><a href="#contato" data-t="n6"></a></nav>
 <button class="ic" id="lg" aria-label="Português / English">EN</button>
 <button class="ic" id="th" aria-label="Tema claro / escuro">☾</button>
 <button class="ic" id="bg" aria-label="Menu">☰</button>
@@ -194,6 +221,7 @@ h2{font-size:1.8rem}
 <div class="sv rv"><div><strong data-t="s1t"></strong><span data-t="s1d"></span></div><div><strong data-t="s2t"></strong><span data-t="s2d"></span></div><div><strong data-t="s3t"></strong><span data-t="s3d"></span></div></div>
 </div></section>
 
+<section class="nx-sec" id="proximo"><div class="w"><div id="nx" class="rv z"></div></div></section>
 <section id="formacao"><div class="w">
 <h2 data-t="tj"></h2>
 <div class="two">
@@ -246,9 +274,10 @@ h2{font-size:1.8rem}
 </main>
 
 <footer><div class="w"><p>© 2026 Enf. Moniza Cavalcante · Avance APH e Treinamentos · Parelhas, RN</p>
-<p class="dev">Desenvolvido por <a href="https://github.com/NiltonJhons" target="_blank" rel="noopener">NiltonJhons</a></p></div></footer>
+<p class="dev">Desenvolvido por <a href="https://github.com/NiltonJhons" target="_blank" rel="noopener">NiltonJhons</a> · <a href="#" id="adl">Acesso restrito</a></p>
 <div class="fl"><button id="up" aria-label="Voltar ao topo">↑</button><a class="wa" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.4A10 10 0 1 0 12 2z"/><text x="12" y="15.500" font-size="8" font-weight="700" text-anchor="middle" fill="#25d366" font-family="sans-serif">WA</text></svg></a></div>
 
+</div></footer><dialog id="ad"><button class="x" id="adx" aria-label="Fechar">×</button><div id="adb"></div></dialog>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],R=document.documentElement;
 history.scrollRestoration="manual";
@@ -316,6 +345,48 @@ dir(".ab>.frame",["l"]);dir(".ab>div:last-child",["r"]);dir(".two>.pn",["l","r"]
 $$(".grid,.sk,.sv,.info,.two,.dep").forEach(g=>[...g.children].forEach((e,n)=>e.style.setProperty("--d",n*.14+"s")));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("v");io.unobserve(t);t.addEventListener("transitionend",x=>{if(x.target===t&&t.matches(".card,.sk>div,.ci"))t.classList.remove("rv","v","l","r","z")})}}),{threshold:.15,rootMargin:"0px 0px -6% 0px"});
 $$(".rv").forEach(e=>io.observe(e));
+$$(".card details").forEach(d=>d.addEventListener("toggle",()=>{if(d.open)$$(".card details").forEach(o=>{if(o!==d)o.open=false})}));
+</script>
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import{getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import{getFirestore,doc,onSnapshot,setDoc,deleteDoc}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const CFG={apiKey:"AIzaSyC2OerSE3sievWAxd_V8fwt2s51R45jrZM",authDomain:"avanceaph-d10d5.firebaseapp.com",projectId:"avanceaph-d10d5",storageBucket:"avanceaph-d10d5.firebasestorage.app",messagingSenderId:"903132458251",appId:"1:903132458251:web:6ba457ede106cbcbfcc60e"};
+const ok=CFG.apiKey!=="COLE_AQUI";
+let auth,ref,user=null,data=ok?undefined:null;
+const X={pt:{n7:"Agenda",t:"Próximo curso",s:"Garanta sua vaga na próxima turma.",em:"Novas turmas em breve",ed:"A data do próximo curso ainda não foi definida. Chame no WhatsApp para entrar na lista de interessados e ser avisado primeiro.",li:"Entrar na lista de interessados",vo:"Vagas abertas",ve:"Vagas esgotadas",va:"vagas disponíveis",v1:"vaga disponível",rs:"Reservar minha vaga",es:"Entrar na lista de espera",d:"Data",h:"Horário",c:"Cidade",l:"Local",m1:"Olá, Moniza! Quero reservar minha vaga no curso ",m2:"Olá, Moniza! Quero entrar na lista de espera do curso ",m3:"Olá, Moniza! Quero ser avisado(a) sobre os próximos cursos."},
+en:{n7:"Schedule",t:"Next course",s:"Reserve your spot in the next class.",em:"New classes coming soon",ed:"The date of the next course has not been set yet. Message us on WhatsApp to join the interest list and be the first to know.",li:"Join the interest list",vo:"Spots open",ve:"Sold out",va:"spots available",v1:"spot available",rs:"Reserve my spot",es:"Join the waiting list",d:"Date",h:"Time",c:"City",l:"Venue",m1:"Hello, Moniza! I would like to reserve my spot in the course ",m2:"Hello, Moniza! I would like to join the waiting list for the course ",m3:"Hello, Moniza! I would like to be notified about upcoming courses."}};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+function draw(){
+const x=X[L],d=data,past=d&&new Date(d.data+"T23:59:59")<new Date();
+$("#n7").textContent=x.n7;
+let h=`<h2>${x.t}</h2><p class="sub">${x.s}</p>`;
+if(d===undefined){}
+else if(!d||past)h+=`<div class="ne"><i>🗓️</i><h3>${x.em}</h3><p>${x.ed}</p><button class="btn" data-m="${esc(x.m3)}">${x.li}</button></div>`;
+else{const o=d.aberto&&d.vagas>0,cn=d.curso=="outro"?(d.outro||""):(D[L][d.curso]||""),dt=new Date(d.data+"T00:00:00").toLocaleDateString(L==="pt"?"pt-BR":"en-US",{weekday:"long",day:"numeric",month:"long",year:"numeric"}),w=`${cn} (${d.cidade}, ${dt})`;
+h+=`<div class="nc"><div><h3>${esc(cn)}</h3><div class="ng"><div><i>📅</i><span><small>${x.d}</small><b>${esc(dt)}</b></span></div><div><i>🕒</i><span><small>${x.h}</small><b>${esc(d.hora)}</b></span></div><div><i>📍</i><span><small>${x.c}</small><b>${esc(d.cidade)}</b></span></div><div><i>🏫</i><span><small>${x.l}</small><b>${esc(d.local)}</b></span></div></div></div><div class="nr"><span class="vg ${o?"on":"off"}">${o?x.vo:x.ve}</span>${o?`<div class="nv">${d.vagas}<small>${d.vagas==1?x.v1:x.va}</small></div>`:""}<button class="btn" data-m="${esc((o?x.m1:x.m2)+w)}">${o?x.rs:x.es}</button></div></div>`}
+$("#nx").innerHTML=h;
+$$("#nx [data-m]").forEach(b=>b.onclick=()=>open(wa(b.dataset.m),"_blank","noopener"))}
+const dlg=$("#ad");
+function adm(){
+const b=$("#adb");
+if(!ok){b.innerHTML="<h3>Acesso restrito</h3><p>O Firebase ainda não foi configurado.</p>";return}
+if(!user){b.innerHTML=`<h3>Acesso restrito</h3><form id="lf"><label>E-mail<input type="email" id="le" required autocomplete="username"></label><label>Senha<input type="password" id="lp" required autocomplete="current-password"></label><p class="er" id="er"></p><button class="btn">Entrar</button></form>`;
+$("#lf").onsubmit=async e=>{e.preventDefault();try{await signInWithEmailAndPassword(auth,$("#le").value,$("#lp").value)}catch(_){$("#er").textContent="E-mail ou senha incorretos."}};return}
+const d=data||{};
+b.innerHTML=`<h3>Próximo curso</h3><form id="cf"><label>Curso<select id="fc2">${["c1t","c2t","c3t"].map(k=>`<option value="${k}" ${d.curso==k?"selected":""}>${D.pt[k]}</option>`).join("")}<option value="outro" ${d.curso=="outro"?"selected":""}>Outros</option></select></label><label id="fxw" style="display:${d.curso=="outro"?"grid":"none"}">Nome do curso<input id="fx" value="${esc(d.outro)}"></label><div class="r2"><label>Data<input type="date" id="fd" value="${esc(d.data)}" required></label><label>Horário<input type="time" id="fh" value="${esc(d.hora)}" required></label></div><label>Cidade<input id="fy" value="${esc(d.cidade)}" required></label><label>Local<input id="fL" value="${esc(d.local)}" required></label><div class="r2"><label>Vagas<input type="number" min="0" id="fv" value="${d.vagas??10}" required></label><label class="chk"><input type="checkbox" id="fa" ${d.aberto!==false?"checked":""}>Inscrições abertas</label></div><p class="er" id="er"></p><button class="btn">Salvar</button><button type="button" class="btn o2" id="fr">Remover curso</button><button type="button" class="btn o2" id="fo">Sair</button></form>`;
+$("#fc2").onchange=e=>$("#fxw").style.display=e.target.value=="outro"?"grid":"none";
+$("#cf").onsubmit=async e=>{e.preventDefault();if($("#fc2").value=="outro"&&!$("#fx").value.trim()){$("#er").textContent="Informe o nome do curso.";return}try{await setDoc(ref,{curso:$("#fc2").value,outro:$("#fx").value.trim(),data:$("#fd").value,hora:$("#fh").value,cidade:$("#fy").value.trim(),local:$("#fL").value.trim(),vagas:+$("#fv").value,aberto:$("#fa").checked});dlg.close()}catch(err){console.error("SALVAR:",err);$("#er").textContent="Não foi possível salvar. Confira as regras do Firestore."}};
+$("#fr").onclick=async()=>{if(confirm("Remover o curso e mostrar 'em breve'?")){await deleteDoc(ref);dlg.close()}};
+$("#fo").onclick=()=>signOut(auth)}
+$("#adl").onclick=e=>{e.preventDefault();adm();dlg.showModal()};
+$("#adx").onclick=()=>dlg.close();
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+$("#lg").addEventListener("click",()=>setTimeout(draw));
+if(ok){const app=initializeApp(CFG);auth=getAuth(app);ref=doc(getFirestore(app),"site","proximoCurso");
+onSnapshot(ref,s=>{data=s.exists()?s.data():null;draw()},err=>{console.error("LEITURA:",err);data=null;draw()});
+onAuthStateChanged(auth,u=>{user=u;adm()})}
+draw();
 </script>
 </body>
 </html>
